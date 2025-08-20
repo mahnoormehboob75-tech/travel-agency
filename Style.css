@@ -1,0 +1,38 @@
+.navbar .nav-link {
+  font-weight: 700;  /* Ensure bold */
+}
+
+
+.navbar .btn-warning {
+  border-radius: 25px;
+  font-weight: 600;
+  padding: 5px 20px;
+}
+body {
+  font-family: 'Roboto', sans-serif;
+  overflow-x: hidden;
+}
+
+.abc {
+  color: yellow;
+}
+
+.hero {
+  height: 100vh;
+  background: url('https://shahbaz-travel-app.netlify.app/image/banner.jpg') no-repeat center center/cover;
+}
+
+.hero h1, .hero h3, .hero p {
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+}
+
+.btn-warning {
+  background-color: #ffc107;
+  color: black;
+}
+
+.card img {
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+}
